@@ -5,5 +5,5 @@
 ### Código
 ```csharp 
 using var sefaz = new Sefaz.Core.Sefaz(caminhoCertificado, senhaCertificado);
-await sefaz.DownloadNFe(codigoUF, cnpj, chaveNFe, localArquivo);
+var doc = await sefaz.DownloadNFe(codigoUF, cnpj, chaveNFe);
 ```
