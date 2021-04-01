@@ -20,6 +20,6 @@ Obs.: Os documentos e eventos são disponibilizados de acordo com a participaç�
 ### Código
 ```csharp 
 using var sefaz = new Sefaz.Core.Sefaz(caminhoCertificado, senhaCertificado);
-var doc = await sefaz.DownloadNFe(codigoUF, cnpj, chaveNFe);
+var doc = await sefaz.BaixarNFe(codigoUF, cnpj, chaveNFe);
 doc.SalvarArquivo("Arquivo.xml");
 ```
