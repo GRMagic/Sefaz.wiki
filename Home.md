@@ -5,7 +5,7 @@ O pacote original já está em funcionamento a alguns anos, ele é mais antigo q
 Caso alguém tenha interesse na solução completa, com dashboard web e API Rest para integração podem entrar em contato comigo.
 
 ### Funcionalidades
-- Utilizar certificados do tipo A1 (arquivos .p12 .pfx ...)
+- Utilizar certificados dos tipos A1 e A3
 - Baixar o XML da NF-e assinado e com validade jurídica!
 - Buscar as NF-e emitidas nos últimos 90 dias.
 - Consultar eventos dos últimos 90 dias
@@ -20,6 +20,6 @@ Obs.: Os documentos e eventos são disponibilizados de acordo com a participaç�
 ### Código
 ```csharp 
 using var sefaz = new Sefaz.Core.Sefaz(caminhoCertificado, senhaCertificado);
-var doc = await sefaz.BaixarNFe(codigoUF, cnpj, chaveNFe);
+var doc = await sefaz.BaixarNFeAsync(codigoUF, cnpj, chaveNFe);
 doc.SalvarArquivo("Arquivo.xml");
 ```
