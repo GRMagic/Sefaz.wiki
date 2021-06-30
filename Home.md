@@ -23,3 +23,4 @@ using var sefaz = new Sefaz.Core.Sefaz(caminhoCertificado, senhaCertificado);
 var doc = await sefaz.BaixarNFeAsync(codigoUF, cnpj, chaveNFe);
 doc.SalvarArquivo("Arquivo.xml");
 ```
+Mais exemplos podem ser encontrados no projeto [Sefaz.Exemplo](https://github.com/GRMagic/Sefaz/blob/main/src/Sefaz.Exemplo/Program.cs)
