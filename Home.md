@@ -6,8 +6,9 @@ Caso alguém tenha interesse na solução completa, com dashboard web e API Rest
 
 ### Funcionalidades
 - Utilizar certificados dos tipos A1 e A3
-- Baixar o XML da NF-e assinado e com validade jurídica!
+- Baixar XMLs de NF-e e CT-e assinados e com validade jurídica!
 - Buscar as NF-e emitidas nos últimos 90 dias.
+- Buscar as CT-e emitidas nos últimos 90 dias.
 - Consultar eventos dos últimos 90 dias
 - Salvar o documento XML válido (igual quando baixa do site da fazenda)
 
